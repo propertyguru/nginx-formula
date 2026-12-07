@@ -300,6 +300,7 @@ GEM
       ms_rest_azure (~> 0.12.0)
     azure_mgmt_storage (0.23.0)
       ms_rest_azure (~> 0.12.0)
+    base64 (0.3.0)
     bcrypt_pbkdf (1.1.0)
     bson (4.15.0)
     builder (3.2.4)
@@ -485,7 +486,8 @@ GEM
       parser (>= 3.1.1.0)
     ruby-progressbar (1.11.0)
     ruby2_keywords (0.0.5)
-    rubyntlm (0.6.3)
+    rubyntlm (0.6.8)
+      base64
     rubyzip (2.3.2)
     semverse (3.0.2)
     signet (0.17.0)
@@ -673,6 +675,7 @@ DEPENDENCIES
   kitchen-inspec (>= 2.5.0)
   kitchen-salt (>= 0.7.2)
   kitchen-vagrant
+  rubyntlm (>= 0.6.6)
 
 BUNDLED WITH
    2.1.2

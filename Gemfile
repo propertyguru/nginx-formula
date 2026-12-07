@@ -21,3 +21,5 @@ gem 'kitchen-salt', '>= 0.7.2'
 group :vagrant do
   gem 'kitchen-vagrant'
 end
+
+gem 'rubyntlm', '>= 0.6.6'
